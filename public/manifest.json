@@ -1,0 +1,17 @@
+{
+  "name": "Arua Public Secondary Portal",
+  "short_name": "Arua Portal",
+  "description": "Arua Public Secondary Portal — Academic supervision, teacher progress summaries, student attendance, and faculty communication for Arua Public Secondary School.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0A2E8A",
+  "background_color": "#F8FAFC",
+  "icons": [
+    {
+      "src": "/assets/aistudio/IMG_0933f519-73bc-4c4a-9892-352c2734ce75_e0ad3f33.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

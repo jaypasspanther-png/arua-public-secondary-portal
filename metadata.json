@@ -1,0 +1,6 @@
+{
+  "name": "Arua Public Secondary School — Director of Studies Portal",
+  "description": "Academic supervision, teacher progress summaries, classroom performance analytics, automated feedback, and direct faculty communication for Arua Public Secondary School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
